@@ -1,0 +1,70 @@
+{
+  "collectedAt": "2026-12-14T10:00:00Z",
+  "storageAccounts": [
+    {
+      "name": "mydata",
+      "allowBlobPublicAccess": true,
+      "httpsOnly": false
+    },
+    {
+      "name": "securelogs",
+      "allowBlobPublicAccess": false,
+      "httpsOnly": true
+    }
+  ],
+  "nsgRules": [
+    {
+      "nsg": "web-nsg",
+      "name": "allow-ssh",
+      "port": "22",
+      "source": "0.0.0.0/0",
+      "access": "Allow",
+      "direction": "Inbound"
+    },
+    {
+      "nsg": "web-nsg",
+      "name": "allow-https",
+      "port": "443",
+      "source": "0.0.0.0/0",
+      "access": "Allow",
+      "direction": "Inbound"
+    }
+  ],
+  "roleAssignments": [
+    {
+      "principal": "user1",
+      "role": "Owner",
+      "scope": "subscription"
+    },
+    {
+      "principal": "user2",
+      "role": "Owner",
+      "scope": "subscription"
+    },
+    {
+      "principal": "user3",
+      "role": "Owner",
+      "scope": "subscription"
+    },
+    {
+      "principal": "user4",
+      "role": "Owner",
+      "scope": "subscription"
+    },
+    {
+      "principal": "user5",
+      "role": "Reader",
+      "scope": "subscription"
+    }
+  ],
+  "disks": [
+    {
+      "name": "vm1-osdisk",
+      "encrypted": false
+    },
+    {
+      "name": "vm1-datadisk",
+      "encrypted": true
+    }
+  ]
+}

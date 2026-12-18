@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CloudAuditor.Tests/CloudAuditor.Tests.csproj" />
+  <Project Path="CloudAuditor/CloudAuditor.csproj" />
+</Solution>
