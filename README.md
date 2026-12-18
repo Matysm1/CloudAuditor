@@ -88,7 +88,9 @@ az group delete --name rg-auditor-test --yes
 
 | Avant correction | Après correction |
 |---|---|
-| ![avant](docs/before.png) | ![après](docs/after.png) |
+ <img width="1308" height="735" alt="before png" src="https://github.com/user-attachments/assets/0de6b785-7e90-4413-8e88-a1de9a2c0de6" />
+<img width="1300" height="730" alt="after png" src="https://github.com/user-attachments/assets/f86edac9-2453-44cc-9f70-6e1fed8ccae7" />
+
 
 ## Tests
 
